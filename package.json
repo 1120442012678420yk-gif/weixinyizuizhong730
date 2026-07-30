@@ -1,0 +1,15 @@
+{
+  "name": "weixinyizuzizhong",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A static character design portfolio prepared for GitHub and Cloudflare.",
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/build.mjs --check",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
